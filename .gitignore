@@ -1,0 +1,26 @@
+# Rust build output
+/target/
+**/*.rs.bk
+*.pdb
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Editor and IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Scratch space
+/temp/
+CLAUDE.md
+
+# Claude Code
+CLAUDE.md
